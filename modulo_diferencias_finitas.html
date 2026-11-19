@@ -1651,8 +1651,8 @@
                             </div>
                             <canvas id="canvasMolecule2D" width="350" height="350" class="interactive-grid-canvas"></canvas>
                             <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; font-size:0.75rem; color:var(--muted); margin-top:10px;">
-                                <span>🟠 <strong>Naranja:</strong> Frontera Dirichlet (conocida)</span>
-                                <span>🔵 <strong>Azul:</strong> Nodo interno (incógnita)</span>
+                                <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#f59e0b;margin-right:5px;vertical-align:middle;"></span><strong>Naranja:</strong> Frontera Dirichlet (conocida)</span>
+                                <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#2563eb;margin-right:5px;vertical-align:middle;"></span><strong>Azul:</strong> Nodo interno (incógnita)</span>
                             </div>
                         </div>
 
@@ -1840,11 +1840,11 @@
                             <span class="control-label">Control de Iteraciones</span>
                             <div class="btn-row">
                                 <button class="btn primary" onclick="stepHeatIteration()" style="flex:1;">Paso +1 (Iterar)</button>
-                                <button class="btn amber" id="btnHeatAnim" onclick="toggleHeatAnimation()" style="flex:1;">▶ Animar</button>
+                                <button class="btn amber" id="btnHeatAnim" onclick="toggleHeatAnimation()" style="flex:1;">Animar</button>
                             </div>
                             <div class="btn-row" style="margin-top:4px;">
-                                <button class="btn success" onclick="convergeHeatAuto()" style="flex:1;">⚡ Converger automáticamente</button>
-                                <button class="btn" onclick="resetHeatPlate()">↺ Reiniciar</button>
+                                <button class="btn success" onclick="convergeHeatAuto()" style="flex:1;">Converger automáticamente</button>
+                                <button class="btn" onclick="resetHeatPlate()">Reiniciar</button>
                             </div>
                         </div>
 
@@ -2110,12 +2110,12 @@
                 <!-- PUENTE DIRECTO: SIMILITUD CON LA PLACA DE CALOR CUANDO NO HAY CARGAS (rho = 0) -->
                 <div class="analogy-bridge-banner">
                     <div style="font-size:0.92rem; color:var(--text);">
-                        <strong>🔥 ¿Qué ocurre si quitamos todas las cargas internas ($\rho = 0$) y dejamos solo voltajes en las fronteras con una condición inicial $V_0$?</strong><br>
+                        <strong>¿Qué ocurre si quitamos todas las cargas internas ($\rho = 0$) y dejamos solo voltajes en las fronteras con una condición inicial $V_0$?</strong><br>
                         La ecuación de Poisson se convierte en $\nabla^2 V = 0$ (Laplace), <strong>exactamente la misma ecuación que la Placa de Calor 2D ($\nabla^2 T = 0$) de la Página 3</strong>. Si inicializamos el interior en $V_0 = 0\text{ V}$ y fijamos voltajes en los bordes, cada iteración difunde el potencial desde la frontera hacia adentro de forma idéntica a la temperatura. ¡Pruébalo en vivo abajo!
                     </div>
                     <div class="btn-row">
-                        <button class="btn amber sm" onclick="launchHeatLikeElectro('caso1')">🔥 Ver como Placa de Calor — Caso 1 (100 V arriba / 0 V resto, $V_0 = 0\text{ V}$)</button>
-                        <button class="btn primary sm" onclick="launchHeatLikeElectro('caso2')">🔥 Ver como Placa de Calor — Caso 2 (100 / 10 / 30 / 60 V, $V_0 = 0\text{ V}$)</button>
+                        <button class="btn amber sm" onclick="launchHeatLikeElectro('caso1')">Ver como Placa de Calor — Caso 1 (100 V arriba / 0 V resto, $V_0 = 0\text{ V}$)</button>
+                        <button class="btn primary sm" onclick="launchHeatLikeElectro('caso2')">Ver como Placa de Calor — Caso 2 (100 / 10 / 30 / 60 V, $V_0 = 0\text{ V}$)</button>
                     </div>
                 </div>
             </div>
@@ -2132,7 +2132,7 @@
                         <button class="btn sm" onclick="applyElectroPreset('single')">Carga Central (+ρ)</button>
                         <button class="btn sm" onclick="applyElectroPreset('capacitor')">Placas + Carga</button>
                         <button class="btn sm" onclick="applyElectroPreset('clear')">Limpiar Cargas (Laplace)</button>
-                        <button class="btn sm amber" onclick="applyElectroPreset('heatAnalogy')">🔥 Solo Fronteras + V₀ (Tipo Calor)</button>
+                        <button class="btn sm amber" onclick="applyElectroPreset('heatAnalogy')">Solo Fronteras + V₀ (Tipo Calor)</button>
                     </div>
                 </div>
 
@@ -2141,9 +2141,9 @@
                         <div class="control-group">
                             <span class="control-label">Pincel al hacer clic en un nodo interno</span>
                             <div class="btn-row">
-                                <button class="btn sm active-tool" id="toolPos" onclick="setChargeTool(1)" style="flex:1;">➕ Carga +ρ</button>
-                                <button class="btn sm" id="toolNeg" onclick="setChargeTool(-1)" style="flex:1;">➖ Carga -ρ</button>
-                                <button class="btn sm" id="toolZero" onclick="setChargeTool(0)" style="flex:1;">🧹 Borrar</button>
+                                <button class="btn sm active-tool" id="toolPos" onclick="setChargeTool(1)" style="flex:1;">Carga +ρ</button>
+                                <button class="btn sm" id="toolNeg" onclick="setChargeTool(-1)" style="flex:1;">Carga -ρ</button>
+                                <button class="btn sm" id="toolZero" onclick="setChargeTool(0)" style="flex:1;">Borrar</button>
                             </div>
                         </div>
 
@@ -2187,12 +2187,12 @@
                             <div style="display:flex; align-items:center; gap:8px; margin-top:4px;">
                                 <label for="p4InitV" style="font-size:0.78rem; font-weight:700; color:var(--text-secondary); white-space:nowrap;">$V_0$ inicial [V]:</label>
                                 <input type="number" id="p4InitV" value="0" step="5" style="padding:5px 8px;">
-                                <button class="btn sm" onclick="resetElectroToInitial()" title="Pone el interior en V₀ (iteración k = 0)">↺ Iniciar en $V_0$</button>
+                                <button class="btn sm" onclick="resetElectroToInitial()" title="Pone el interior en V₀ (iteración k = 0)">Iniciar en $V_0$</button>
                             </div>
                             <div class="btn-row" style="margin-top:6px;">
                                 <button class="btn primary sm" onclick="stepElectroIteration()" style="flex:1;">Paso +1</button>
-                                <button class="btn amber sm" id="btnElectroAnim" onclick="toggleElectroAnimation()" style="flex:1;">▶ Animar</button>
-                                <button class="btn success sm" onclick="solveAndRenderPage4()" style="flex:1;">⚡ Converger</button>
+                                <button class="btn amber sm" id="btnElectroAnim" onclick="toggleElectroAnimation()" style="flex:1;">Animar</button>
+                                <button class="btn success sm" onclick="solveAndRenderPage4()" style="flex:1;">Converger</button>
                             </div>
                             <div id="p4IterBadge" style="margin-top:6px; font-size:0.78rem; font-weight:700; color:#1e40af; background:#eff6ff; border:1px solid #bfdbfe; border-radius:6px; padding:5px 8px;">
                                 Estado: Solución convergente ($\nabla^2 V = -\rho/\varepsilon$)
@@ -2267,7 +2267,7 @@
             <!-- SÍNTESIS FINAL: CONEXIÓN CON ELEMENTOS FINITOS (MEF) -->
             <div class="card" style="margin-top: 24px;">
                 <div class="card-header">
-                    <div class="card-icon">🌉</div>
+                    <div class="card-icon">4.4</div>
                     <h3>Síntesis del Módulo: De Diferencias Finitas (MDF) hacia Elementos Finitos (MEF)</h3>
                 </div>
                 <p>
@@ -2303,7 +2303,7 @@
 
             <div class="bottom-pager">
                 <button class="btn" onclick="goToPage(2)">← Página 3: Difusión de Calor en 2D</button>
-                <button class="btn primary" onclick="goToPage(0)">↺ Volver al Inicio (Página 1)</button>
+                <button class="btn primary" onclick="goToPage(0)">Volver al Inicio (Página 1)</button>
             </div>
         </section>
 
@@ -2728,7 +2728,7 @@
             const rFmt = +r.toFixed(2);
 
             document.getElementById('p2NodeTitle').innerText =
-                `Ecuación Algebraica en el Nodo Interno (${ci}, ${cj})` + (p2Pinned ? ' 📌 [Fijado]' : '');
+                `Ecuación Algebraica en el Nodo Interno (${ci}, ${cj})` + (p2Pinned ? ' [Fijado]' : '');
 
             // Paso 1: simbólica directa
             const rStr = rFmt === 1 ? '' : `${rFmt}·`;
@@ -3078,7 +3078,7 @@
             const badge = document.getElementById('p3StatusBadge');
             if (maxDiff < tol) {
                 badge.className = 'insight-callout green';
-                badge.innerHTML = `✓ <strong>Convergencia alcanzada</strong> en ${heatIter} iteraciones ($|\\Delta T|_{\\text{máx}} = ${maxDiff.toFixed(5)}\\,^\\circ\\text{C} < \\epsilon$).`;
+                badge.innerHTML = `<strong>Convergencia alcanzada</strong> en ${heatIter} iteraciones ($|\\Delta T|_{\\text{máx}} = ${maxDiff.toFixed(5)}\\,^\\circ\\text{C} < \\epsilon$).`;
             } else {
                 badge.className = 'insight-callout';
                 badge.innerHTML = `Iterando... Cambio máximo actual: <strong>${maxDiff.toFixed(4)} °C</strong> (meta: &lt; ${tol} °C).`;
@@ -3096,10 +3096,10 @@
             if (heatTimer) {
                 clearInterval(heatTimer);
                 heatTimer = null;
-                btn.innerText = '▶ Animar';
+                btn.innerText = 'Animar';
                 return;
             }
-            btn.innerText = '⏸ Pausar';
+            btn.innerText = 'Pausar';
             heatTimer = setInterval(() => {
                 const tol = parseFloat(document.getElementById('p3Tol').value);
                 const maxDiff = performOneGaussSeidelSweep();
@@ -3108,7 +3108,7 @@
                 if (maxDiff < tol || heatIter >= 1500) {
                     clearInterval(heatTimer);
                     heatTimer = null;
-                    btn.innerText = '▶ Animar';
+                    btn.innerText = 'Animar';
                 }
             }, 90);
         }
@@ -3345,7 +3345,7 @@
                 electroTimer = null;
             }
             const btn = document.getElementById('btnElectroAnim');
-            if (btn) btn.innerText = '▶ Animar';
+            if (btn) btn.innerText = 'Animar';
         }
 
         function onP4BorderChange() {
@@ -3377,7 +3377,7 @@
             electroIterCount = 0;
             electroLastStepDelta = 0;
             document.getElementById('p4IterBadge').innerText =
-                `Iteración k = 0 (Interior en V₀ = ${v0} V). Pulsa «Paso +1» o «▶ Animar».`;
+                `Iteración k = 0 (Interior en V₀ = ${v0} V). Pulsa «Paso +1» o «Animar».`;
             renderPage4();
         }
 
@@ -3427,7 +3427,7 @@
             if (!electroIterMode) {
                 resetElectroToInitial();
             }
-            document.getElementById('btnElectroAnim').innerText = '⏸ Pausar';
+            document.getElementById('btnElectroAnim').innerText = 'Pausar';
             electroTimer = setInterval(() => {
                 const d = stepElectroIteration(true);
                 if (d < 0.005 || electroIterCount > 600) {

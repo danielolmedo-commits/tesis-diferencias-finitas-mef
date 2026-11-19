@@ -951,13 +951,13 @@
                     </div>
                     <div class="video-actions">
                         <button id="btnPrevVideo" class="action-btn" onclick="navigateLesson(-1)" disabled>
-                            ◀ Clase Anterior
+                            ← Clase Anterior
                         </button>
                         <button id="btnNextVideo" class="action-btn primary" onclick="navigateLesson(1)">
-                            Siguiente Clase ▶
+                            Siguiente Clase →
                         </button>
                         <button id="btnToggleComplete" class="action-btn btn-complete" onclick="toggleCurrentCompleted()">
-                            ✓ Marcar como Completada
+                            Marcar como Completada
                         </button>
                     </div>
                 </div>
@@ -966,17 +966,17 @@
             <!-- PESTAÑAS ACADÉMICAS INFERIORES -->
             <div class="tabs-header">
                 <button class="tab-btn active" onclick="switchMainTab('simulador')">
-                    🔬 Laboratorio & Simulador FEM
+                    Laboratorio & Simulador FEM
                     <span class="tab-badge">Interactivo</span>
                 </button>
                 <button class="tab-btn" onclick="switchMainTab('teoria')">
-                    📐 Formulación Teórica & Deducción
+                    Formulación Teórica & Deducción
                 </button>
                 <button class="tab-btn" onclick="switchMainTab('codigo')">
-                    💻 Código de la Tesis (Python)
+                    Código de la Tesis (Python)
                 </button>
                 <button class="tab-btn" onclick="switchMainTab('tesis')">
-                    📖 Resumen de Tesis & Referencias
+                    Resumen de Tesis & Referencias
                 </button>
             </div>
 
@@ -989,7 +989,7 @@
                     <!-- COLUMNA IZQUIERDA: PARÁMETROS DEL PROBLEMA FÍSICO -->
                     <div class="params-card">
                         <h2 class="card-title">
-                            ⚙️ Parámetros Físicos
+                            Parámetros Físicos
                         </h2>
                         
                         <div class="control-item">
@@ -1127,7 +1127,7 @@
                                 $$\text{Integración por partes: } \int_{0}^{l_e} k \frac{dT}{dx} \frac{dw}{dx} dx = \int_{0}^{l_e} Q w \, dx + \left[ k \frac{dT}{dx} w \right]_{0}^{l_e} \quad (\text{Requiere sólo } C^0)$$
                             </div>
                             <div style="background: #f1f5f9; padding: 15px; border-radius: 8px; font-size: 0.88rem; line-height: 1.6;">
-                                <strong>💡 Clave Pedagógica para la Tesis:</strong>
+                                <strong>Clave Pedagógica para la Tesis:</strong>
                                 Al integrar por partes, rebajamos la derivada de orden 2 a orden 1. Esto permite usar funciones de interpolación lineales muy sencillas y garantiza que el sistema matricial resultante sea simétrico y definido positivo.
                             </div>
                         </div>
@@ -1164,7 +1164,7 @@
                             <div class="thermal-bar-container">
                                 <div class="thermal-bar-label">
                                     <span>Mapa Térmico Continuo en la Barra 1D ($x=0$ a $x=L$):</span>
-                                    <span id="bar-extremes">T1 = 100°C ➔ Tn = 30°C</span>
+                                    <span id="bar-extremes">T1 = 100°C → Tn = 30°C</span>
                                 </div>
                                 <div id="thermalGradientBar" class="thermal-gradient-bar"></div>
                                 <div id="nodesTrack" class="nodes-marker-track"></div>
@@ -1224,7 +1224,7 @@
                 <div style="max-width: 900px; margin: 0 auto;">
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 15px;">
                         <h3 style="color:#0f172a;">Implementación Modular en Python (<a href="file:///c:/tesis/fem%201dimension/fem_1d.py" style="color:var(--primary);text-decoration:none;">fem_1d.py</a>)</h3>
-                        <button class="copy-btn" onclick="copyPythonCode()">📋 Copiar Código</button>
+                        <button class="copy-btn" onclick="copyPythonCode()">Copiar Código</button>
                     </div>
                     <pre class="code-container"><code id="pythonCodeBlock">"""
 Módulo de Elemento Finito (FEM) en 1D para Transferencia de Calor (Poisson)
@@ -1281,7 +1281,7 @@ def element_load_vector(Q: float, le: float):
                         <p style="font-size: 0.9rem; color: #1e3a8a;">
                             El diseño didáctico y la estructura temática de los 17 hitos del curso se basan directamente en la serie tutorial de <strong>Enmanuel Araujo ING</strong>:
                             <br>
-                            🔗 <a href="https://www.youtube.com/watch?v=ado7u7pOPSE&list=PLlS9WNYGhTpOCQZJbhm5DBs7HEioF99JI" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: bold;">
+                            <a href="https://www.youtube.com/watch?v=ado7u7pOPSE&list=PLlS9WNYGhTpOCQZJbhm5DBs7HEioF99JI" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: bold;">
                                 Finite Element Method - 1D - Heat Transfer (Lista Completa en YouTube)
                             </a>
                         </p>
@@ -1570,8 +1570,8 @@ def element_load_vector(Q: float, le: float):
                         <div class="lesson-details">
                             <div class="lesson-title">${lesson.title}</div>
                             <div class="lesson-sub">
-                                <span class="duration-tag">⏱ ${lesson.duration}</span>
-                                <span class="interactive-tag">⚡ Laboratorio</span>
+                                <span class="duration-tag">${lesson.duration}</span>
+                                <span class="interactive-tag">Laboratorio</span>
                             </div>
                         </div>
                     `;
@@ -1656,7 +1656,7 @@ def element_load_vector(Q: float, le: float):
             const btn = document.getElementById('btnToggleComplete');
             if (completedSet.has(currentLessonIndex)) {
                 btn.classList.add('completed');
-                btn.innerHTML = '✓ Completada';
+                btn.innerHTML = 'Completada';
             } else {
                 btn.classList.remove('completed');
                 btn.innerHTML = 'Marcar como Completada';
@@ -2010,7 +2010,7 @@ def element_load_vector(Q: float, le: float):
             });
 
             document.getElementById('thermalGradientBar').style.background = `linear-gradient(to right, ${stops.join(', ')})`;
-            document.getElementById('bar-extremes').innerText = `T(0) = ${nodes_T[0].toFixed(1)}°C ➔ T(L) = ${nodes_T[nodes_T.length - 1].toFixed(1)}°C | T_max = ${maxT.toFixed(1)}°C`;
+            document.getElementById('bar-extremes').innerText = `T(0) = ${nodes_T[0].toFixed(1)}°C → T(L) = ${nodes_T[nodes_T.length - 1].toFixed(1)}°C | T_max = ${maxT.toFixed(1)}°C`;
 
             // Marcadores de nodos
             const track = document.getElementById('nodesTrack');

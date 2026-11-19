@@ -1014,10 +1014,10 @@
     <header>
         <div class="header-left">
             <span class="brand-badge">SIMULADOR 2 • TESIS</span>
-            <span class="level-badge">🎓 Nivel Bachillerato ➔ Ingeniería</span>
+            <span class="level-badge">Nivel Bachillerato → Ingeniería</span>
             <div class="course-title">
                 De Diferencias Finitas (FDM) a Elementos Finitos:
-                <span>⚡ Caída de Potencial Eléctrico en 1D</span>
+                <span>Caída de Potencial Eléctrico en 1D</span>
             </div>
         </div>
         <div class="header-right">
@@ -1029,10 +1029,10 @@
                 <strong id="courseProgressText">0 / 22 (0%)</strong>
             </div>
             <a href="simulador.html" class="header-btn" title="Ir al Simulador 1 (Transferencia de Calor FEM)">
-                🔥 Ver Simulador 1 (Calor)
+                Ver Simulador 1 (Calor)
             </a>
             <a href="https://www.youtube.com/playlist?list=PLlS9WNYGhTpOCQZJbhm5DBs7HEioF99JI" target="_blank" rel="noopener noreferrer" class="header-btn youtube-btn">
-                ▶ Playlist Base (17 Videos)
+                Playlist Base (17 Videos)
             </a>
             <button class="sidebar-toggle-btn" onclick="toggleSidebar()" title="Mostrar/Ocultar Temario">
                 ☰
@@ -1056,14 +1056,14 @@
                     <!-- CÁPSULA DE TRADUCCIÓN A NIVEL BACHILLERATO -->
                     <div class="bachillerato-digest-card">
                         <div>
-                            <div class="digest-tag" id="digestTag">💡 Explicación para Bachillerato</div>
+                            <div class="digest-tag" id="digestTag">Explicación para Bachillerato</div>
                             <h2 class="digest-title" id="digestTitle">¿Cómo cae el voltaje a lo largo de un cable?</h2>
                             <p class="digest-body" id="digestBody">
                                 Imagina que conectas una batería de 12 Voltios a los extremos de una barra conductora. En vez de usar cálculo complicado, colocamos <strong>multímetros en fila</strong> separados a la misma distancia. ¡Eso es discretizar!
                             </p>
                         </div>
                         <div class="digest-analogy" id="digestAnalogy">
-                            <strong>🎯 Regla de Oro sin Derivadas:</strong> El voltaje en cualquier punto intermedio del cable es simplemente el <strong>promedio de sus dos vecinos</strong> (izquierdo y derecho).
+                            <strong>Regla de Oro sin Derivadas:</strong> El voltaje en cualquier punto intermedio del cable es simplemente el <strong>promedio de sus dos vecinos</strong> (izquierdo y derecho).
                         </div>
                     </div>
                 </div>
@@ -1076,13 +1076,13 @@
                     </div>
                     <div class="video-actions">
                         <button id="btnPrevVideo" class="action-btn" onclick="navigateLesson(-1)" disabled>
-                            ◀ Anterior
+                            ← Anterior
                         </button>
                         <button id="btnNextVideo" class="action-btn primary" onclick="navigateLesson(1)">
-                            Siguiente ▶
+                            Siguiente →
                         </button>
                         <button id="btnToggleComplete" class="action-btn btn-complete" onclick="toggleCurrentCompleted()">
-                            ✓ Marcar Completada
+                            Marcar Completada
                         </button>
                     </div>
                 </div>
@@ -1091,17 +1091,17 @@
             <!-- PESTAÑAS DE NAVEGACIÓN INFERIOR -->
             <div class="tabs-header">
                 <button class="tab-btn active" onclick="switchMainTab('simulador')">
-                    ⚡ Laboratorio de Diferencias Finitas (Potencial 1D)
+                    Laboratorio de Diferencias Finitas (Potencial 1D)
                     <span class="tab-badge">Paso a Paso</span>
                 </button>
                 <button class="tab-btn" onclick="switchMainTab('guia')">
-                    📘 Guía para Bachillerato (Sin Cálculo Avanzado)
+                    Guía para Bachillerato (Sin Cálculo Avanzado)
                 </button>
                 <button class="tab-btn" onclick="switchMainTab('puente')">
-                    🌉 Puente: Diferencias Finitas (FDM) vs. Elementos Finitos (FEM)
+                    Puente: Diferencias Finitas (FDM) vs. Elementos Finitos (FEM)
                 </button>
                 <button class="tab-btn" onclick="switchMainTab('codigo')">
-                    💻 Código Python Súper Simple (FDM 1D)
+                    Código Python Súper Simple (FDM 1D)
                 </button>
             </div>
 
@@ -1111,11 +1111,11 @@
                     
                     <!-- PANEL IZQUIERDO: PARÁMETROS DEL CIRCUITO / CABLE 1D -->
                     <div class="params-card">
-                        <h2 class="card-title">🔋 Controles del Experimento 1D</h2>
+                        <h2 class="card-title">Controles del Experimento 1D</h2>
 
                         <div class="preset-btns">
-                            <button class="preset-btn" onclick="applyPreset('lineal')">📏 Caída Lineal Simple (Sin carga)</button>
-                            <button class="preset-btn" onclick="applyPreset('carga')">⚡ Con Carga Espacial ($\rho > 0$)</button>
+                            <button class="preset-btn" onclick="applyPreset('lineal')">Caída Lineal Simple (Sin carga)</button>
+                            <button class="preset-btn" onclick="applyPreset('carga')">Con Carga Espacial ($\rho > 0$)</button>
                         </div>
 
                         <div class="control-item">
@@ -1196,15 +1196,15 @@
                                 <h3>1. Discretización: Poniendo Multímetros a lo largo del Cable</h3>
                             </div>
                             <div class="easy-concept-box">
-                                <strong>👦 Idea clave para Bachillerato:</strong> Una barra real tiene infinitos átomos, pero no podemos hacer infinitas cuentas. Por eso elegimos <strong>puntos fijos llamados Nodos</strong> separados por un paso $\Delta x = \frac{L}{N}$. ¡Haz clic en cualquier nodo del cable negro de abajo para inspeccionarlo!
+                                <strong>Idea clave para Bachillerato:</strong> Una barra real tiene infinitos átomos, pero no podemos hacer infinitas cuentas. Por eso elegimos <strong>puntos fijos llamados Nodos</strong> separados por un paso $\Delta x = \frac{L}{N}$. ¡Haz clic en cualquier nodo del cable negro de abajo para inspeccionarlo!
                             </div>
 
                             <!-- CABLE INTERACTIVO CON NODOS -->
                             <div class="circuit-diagram-box">
                                 <div class="circuit-header">
-                                    <span>➕ Fuente Izquierda ($x=0$)</span>
+                                    <span>Fuente Izquierda ($x=0$)</span>
                                     <span>Haz clic en un nodo para medir con el multímetro</span>
-                                    <span>➖ Extremo Derecho ($x=L$)</span>
+                                    <span>Extremo Derecho ($x=L$)</span>
                                 </div>
                                 <div id="wireVisualBar" class="wire-visual"></div>
                             </div>
@@ -1218,7 +1218,7 @@
                                 <h3>2. ¿Por qué Diferencias Finitas es tan fácil? ¡La Regla del Promedio!</h3>
                             </div>
                             <div class="easy-concept-box">
-                                <strong>🧮 De Ecuación Diferencial a Aritmética de Secundaria:</strong><br>
+                                <strong>De Ecuación Diferencial a Aritmética de Secundaria:</strong><br>
                                 En electromagnetismo, la ley de Gauss dice que $-\frac{d^2V}{dx^2} = \frac{\rho}{\varepsilon}$. En <strong>Diferencias Finitas</strong>, cambiamos la derivada segunda por una resta entre 3 nodos seguidos:
                                 $$\frac{-V_{\text{izq}} + 2V_{\text{centro}} - V_{\text{der}}}{(\Delta x)^2} = \frac{\rho}{\varepsilon} \implies \mathbf{V_{\text{centro}} = \frac{V_{\text{izq}} + V_{\text{der}}}{2} + \frac{\rho (\Delta x)^2}{2\varepsilon}}$$
                             </div>
@@ -1231,7 +1231,7 @@
                                     <small style="color:#64748b;">$V_{i-1}$</small>
                                 </div>
                                 <div class="stencil-card center-node">
-                                    <h4 id="stCenterTitle">🎯 Nodo Analizado (Nodo 2)</h4>
+                                    <h4 id="stCenterTitle">Nodo Analizado (Nodo 2)</h4>
                                     <div class="big-val" id="stCenterVal" style="color:var(--primary);">9.00 V</div>
                                     <small id="stFormulaText" style="color:#4338ca; font-weight:700;">Promedio = (12.0 + 6.0) / 2</small>
                                 </div>
@@ -1251,13 +1251,13 @@
                                 <h3>3. ¿Cómo descubre la computadora los voltajes desde cero? (Iteración en Vivo)</h3>
                             </div>
                             <div class="easy-concept-box">
-                                <strong>🕹️ ¡Pruébalo tú mismo!</strong> Al principio, la computadora <strong>no sabe</strong> cuánto vale el voltaje adentro del cable, así que pone todos los nodos internos en <strong>0 V</strong>. En cada paso (iteración), cada nodo calcula el promedio de sus dos vecinos. ¡Presiona <strong>"Dar 1 Paso"</strong> o <strong>"Auto-Animar"</strong> y mira cómo el voltaje viaja por el cable hasta estabilizarse!
+                                <strong>¡Pruébalo tú mismo!</strong> Al principio, la computadora <strong>no sabe</strong> cuánto vale el voltaje adentro del cable, así que pone todos los nodos internos en <strong>0 V</strong>. En cada paso (iteración), cada nodo calcula el promedio de sus dos vecinos. ¡Presiona <strong>"Dar 1 Paso"</strong> o <strong>"Auto-Animar"</strong> y mira cómo el voltaje viaja por el cable hasta estabilizarse!
                             </div>
 
                             <div class="iter-controls">
-                                <button class="iter-btn" onclick="stepIteration()">👣 Dar 1 Paso de Promedio</button>
-                                <button class="iter-btn secondary" id="btnAutoPlay" onclick="toggleAutoIteration()">▶️ Auto-Animar Simulación</button>
-                                <button class="iter-btn reset" onclick="resetIteration()">🔄 Reiniciar Nodos Internos a 0 V</button>
+                                <button class="iter-btn" onclick="stepIteration()">Dar 1 Paso de Promedio</button>
+                                <button class="iter-btn secondary" id="btnAutoPlay" onclick="toggleAutoIteration()">Auto-Animar Simulación</button>
+                                <button class="iter-btn reset" onclick="resetIteration()">Reiniciar Nodos Internos a 0 V</button>
                                 <span style="margin-left:auto; font-weight:700; color:#0f172a;">
                                     Iteración actual: <span id="iterCountBadge" style="color:var(--primary); font-size:1.1rem;">0</span>
                                     | Error máx: <span id="iterErrorBadge" style="color:#059669;">--</span>
@@ -1273,7 +1273,7 @@
                                 <h3>4. El Campo Eléctrico $E(x)$: ¿Qué tan empinada es la caída de voltaje?</h3>
                             </div>
                             <div class="easy-concept-box">
-                                <strong>⚡ El Tobogán Eléctrico:</strong> Imagina que el voltaje $V(x)$ es la altura de un tobogán. Las cargas positivas caen desde donde hay más voltaje hacia donde hay menos voltaje. El <strong>Campo Eléctrico $E$</strong> es simplemente la <strong>pendiente (inclinación)</strong> entre dos nodos seguidos:
+                                <strong>El Tobogán Eléctrico:</strong> Imagina que el voltaje $V(x)$ es la altura de un tobogán. Las cargas positivas caen desde donde hay más voltaje hacia donde hay menos voltaje. El <strong>Campo Eléctrico $E$</strong> es simplemente la <strong>pendiente (inclinación)</strong> entre dos nodos seguidos:
                                 $$E_{\text{tramo}} = -\frac{V_{i+1} - V_i}{\Delta x} = \frac{V_i - V_{i+1}}{\Delta x} \quad [\text{Voltios / metro}]$$
                             </div>
                             <div id="plot-efield" class="plot-container"></div>
@@ -1304,7 +1304,7 @@
             <div id="tab-guia" class="tab-content">
                 <div style="max-width: 900px; margin: 0 auto; background: white; padding: 30px; border-radius: 12px; border: 1px solid var(--border); line-height: 1.75;">
                     <h2 style="color: #0f172a; border-bottom: 3px solid var(--accent); padding-bottom: 10px; margin-bottom: 20px;">
-                        📘 Guía Paso a Paso para Estudiantes de Bachillerato: ¿Cómo simula la Física una Computadora?
+                        Guía Paso a Paso para Estudiantes de Bachillerato: ¿Cómo simula la Física una Computadora?
                     </h2>
 
                     <h3 style="color: #4338ca; margin-top: 18px;">Paso 1: El problema físico (Un divisor de voltaje en un cable)</h3>
@@ -1340,7 +1340,7 @@
             <div id="tab-puente" class="tab-content">
                 <div style="max-width: 920px; margin: 0 auto; background: white; padding: 30px; border-radius: 12px; border: 1px solid var(--border); line-height: 1.7;">
                     <h2 style="color: #0f172a; border-bottom: 3px solid var(--primary); padding-bottom: 10px; margin-bottom: 20px;">
-                        🌉 El Puente Conceptual: De Diferencias Finitas (FDM) a Elementos Finitos (FEM)
+                        El Puente Conceptual: De Diferencias Finitas (FDM) a Elementos Finitos (FEM)
                     </h2>
                     <p style="margin-bottom: 16px;">
                         Una vez que entiendes Diferencias Finitas en el <strong>Módulo 0</strong>, estás 100% preparado para entender los <strong>17 videos del curso de Elementos Finitos (FEM)</strong>. Mira cómo se conectan ambos métodos:
@@ -1388,7 +1388,7 @@
             <!-- PESTAÑA 4: CÓDIGO PYTHON SÚPER SIMPLE -->
             <div id="tab-codigo" class="tab-content">
                 <div style="max-width: 900px; margin: 0 auto;">
-                    <h3 style="margin-bottom: 12px; color:#0f172a;">🐍 Código en Python de Diferencias Finitas 1D (Explicado línea por línea para Bachillerato)</h3>
+                    <h3 style="margin-bottom: 12px; color:#0f172a;">Código en Python de Diferencias Finitas 1D (Explicado línea por línea para Bachillerato)</h3>
                     <pre class="code-container"><code># ==============================================================================
 # SIMULADOR DE CAÍDA DE VOLTAJE EN 1D USANDO DIFERENCIAS FINITAS (NIVEL BACHILLERATO)
 # ==============================================================================
@@ -1439,7 +1439,7 @@ for i in range(N_nodos):
         // ESTRUCTURA DEL CURSO: MÓDULO 0 (DIFERENCIAS FINITAS Y ELECTROMAGNETISMO PARA BACHILLERATO) + MÓDULOS 1-6 (17 VIDEOS FEM)
         const courseData = [
             {
-                module: "⚡ Módulo 0 (Base Previa): Diferencias Finitas y Caída de Potencial 1D (Nivel Bachillerato)",
+                module: "Módulo 0 (Base Previa): Diferencias Finitas y Caída de Potencial 1D (Nivel Bachillerato)",
                 isFDM: true,
                 lessons: [
                     {
@@ -1451,7 +1451,7 @@ for i in range(N_nodos):
                         focusView: "cable",
                         digestTitle: "¿Cómo medimos el voltaje en un cable por partes?",
                         digestBody: "En lugar de estudiar todo el cable continuo de golpe, colocamos multímetros a distancias iguales $\\Delta x$. Cada punto de medición se llama <strong>Nodo</strong>.",
-                        digestAnalogy: "🎯 <strong>Idea clave:</strong> Si partes una barra de $1\\text{ m}$ en $4$ tramos, obtienes $5$ nodos ($N_{\\text{nodos}} = N_{\\text{tramos}} + 1$)."
+                        digestAnalogy: "<strong>Idea clave:</strong> Si partes una barra de $1\\text{ m}$ en $4$ tramos, obtienes $5$ nodos ($N_{\\text{nodos}} = N_{\\text{tramos}} + 1$)."
                     },
                     {
                         index: 2,
@@ -1462,7 +1462,7 @@ for i in range(N_nodos):
                         focusView: "vecinos",
                         digestTitle: "Cero derivadas complicadas: ¡Solo promedios!",
                         digestBody: "En Diferencias Finitas reemplazamos las derivadas por restas simples entre vecinos. Cuando no hay carga encerrada, cada nodo tiene exactamente el voltaje promedio de sus dos vecinos.",
-                        digestAnalogy: "🧮 <strong>Fórmula mágica:</strong> $V_{\\text{centro}} = \\frac{V_{\\text{izq}} + V_{\\text{der}}}{2}$. Si a tu izquierda hay $12\\text{ V}$ y a tu derecha hay $6\\text{ V}$, ¡tú tienes $9\\text{ V}$!"
+                        digestAnalogy: "<strong>Fórmula mágica:</strong> $V_{\\text{centro}} = \\frac{V_{\\text{izq}} + V_{\\text{der}}}{2}$. Si a tu izquierda hay $12\\text{ V}$ y a tu derecha hay $6\\text{ V}$, ¡tú tienes $9\\text{ V}$!"
                     },
                     {
                         index: 3,
@@ -1473,7 +1473,7 @@ for i in range(N_nodos):
                         focusView: "iteracion",
                         digestTitle: "Viendo trabajar al ordenador en cámara lenta",
                         digestBody: "La computadora arranca adivinando $0\\text{ V}$ en los nodos internos y repite la Regla del Promedio muchas veces hasta que los números dejan de cambiar (convergencia).",
-                        digestAnalogy: "🕹️ <strong>Prueba abajo:</strong> Usa el botón <em>'Dar 1 Paso de Promedio'</em> en la pestaña 3 del simulador para verlo en vivo."
+                        digestAnalogy: "<strong>Prueba abajo:</strong> Usa el botón <em>'Dar 1 Paso de Promedio'</em> en la pestaña 3 del simulador para verlo en vivo."
                     },
                     {
                         index: 4,
@@ -1484,7 +1484,7 @@ for i in range(N_nodos):
                         focusView: "campo",
                         digestTitle: "El voltaje es la altura; el Campo Eléctrico es la inclinación",
                         digestBody: "El Campo Eléctrico $E$ nos dice cuántos voltios caen por cada metro que avanzamos: $E = -\\frac{V_{i+1}-V_i}{\\Delta x}$. Es exactamente la fórmula de pendiente de una recta de secundaria.",
-                        digestAnalogy: "⚡ <strong>Si hay carga interna ($\\rho > 0$):</strong> La gráfica se curva como una parábola y el campo eléctrico cambia en cada tramo."
+                        digestAnalogy: "<strong>Si hay carga interna ($\\rho > 0$):</strong> La gráfica se curva como una parábola y el campo eléctrico cambia en cada tramo."
                     },
                     {
                         index: 5,
@@ -1495,7 +1495,7 @@ for i in range(N_nodos):
                         focusView: "sistema",
                         digestTitle: "De un acertijo de secundaria a una Matriz de Ingeniería",
                         digestBody: "Juntar la ecuación de cada nodo forma una tabla de números llamada Matriz con la famosa fila $[-1, 2, -1]$. ¡En Elementos Finitos obtendremos exactamente la misma estructura!",
-                        digestAnalogy: "🌉 <strong>Listo para avanzar:</strong> Ahora los 17 videos de Elementos Finitos tendrán total sentido físico para ti."
+                        digestAnalogy: "<strong>Listo para avanzar:</strong> Ahora los 17 videos de Elementos Finitos tendrán total sentido físico para ti."
                     }
                 ]
             },
@@ -1511,7 +1511,7 @@ for i in range(N_nodos):
                         focusView: "cable",
                         digestTitle: "Video 1: Domain Discretization in 1D",
                         digestBody: "En este primer video de la serie base, vemos cómo dividir la barra 1D en sub-segmentos (elementos) y nodos, exactamente igual que nuestro cable con multímetros.",
-                        digestAnalogy: "🔗 En Diferencias Finitas mirábamos los puntos; en Elementos Finitos miramos los tramos entre puntos."
+                        digestAnalogy: "En Diferencias Finitas mirábamos los puntos; en Elementos Finitos miramos los tramos entre puntos."
                     },
                     {
                         index: 7,
@@ -1522,7 +1522,7 @@ for i in range(N_nodos):
                         focusView: "cable",
                         digestTitle: "Video 2: Localization and Interpolation",
                         digestBody: "Cada tramo entre dos multímetros tiene un nodo izquierdo (1) y uno derecho (2). La tabla de conectividad le dice al programa qué nodos globales une cada tramo.",
-                        digestAnalogy: "📋 Tramo 1 une Nodos (1,2); Tramo 2 une Nodos (2,3), y así sucesivamente."
+                        digestAnalogy: "Tramo 1 une Nodos (1,2); Tramo 2 une Nodos (2,3), y así sucesivamente."
                     }
                 ]
             },
@@ -1538,7 +1538,7 @@ for i in range(N_nodos):
                         focusView: "campo",
                         digestTitle: "Video 3: Shape Functions",
                         digestBody: "¿Cuánto vale el voltaje a mitad de camino entre dos multímetros? Las funciones de forma $N_1$ y $N_2$ son dos líneas rectas que sirven como balanza para promediar.",
-                        digestAnalogy: "⚖️ Justo en la mitad del tramo, $N_1 = 0.5$ y $N_2 = 0.5$."
+                        digestAnalogy: "Justo en la mitad del tramo, $N_1 = 0.5$ y $N_2 = 0.5$."
                     },
                     {
                         index: 9,
@@ -1549,7 +1549,7 @@ for i in range(N_nodos):
                         focusView: "campo",
                         digestTitle: "Video 4: Shape Functions as Interpolation",
                         digestBody: "Conectando los valores medidos en cada nodo mediante rectas obtenemos el perfil completo del potencial eléctrico en cualquier coordenada $x$.",
-                        digestAnalogy: "📈 Es como unir los puntos de una gráfica con una regla."
+                        digestAnalogy: "Es como unir los puntos de una gráfica con una regla."
                     },
                     {
                         index: 10,
@@ -1560,7 +1560,7 @@ for i in range(N_nodos):
                         focusView: "cable",
                         digestTitle: "Video 5: Model Approximation",
                         digestBody: "Al usar rectas tramo por tramo, aproximamos cualquier curva suave de voltaje. Cuantos más nodos pongamos, más idéntica será nuestra aproximación a la curva real.",
-                        digestAnalogy: "🔍 Prueba subir el control de 'Cantidad de Tramos' a 10 cuando hay carga interna."
+                        digestAnalogy: "Prueba subir el control de 'Cantidad de Tramos' a 10 cuando hay carga interna."
                     }
                 ]
             },
@@ -1576,7 +1576,7 @@ for i in range(N_nodos):
                         focusView: "iteracion",
                         digestTitle: "Video 6: Residuals (El Error)",
                         digestBody: "Cuando los voltajes de los nodos todavía no están en su valor exacto (como al inicio de nuestra simulación paso a paso), la ecuación no da cero: lo que sobra se llama Residuo.",
-                        digestAnalogy: "🎯 Simular consiste en hacer que ese Residuo se vuelva cero."
+                        digestAnalogy: "Simular consiste en hacer que ese Residuo se vuelva cero."
                     },
                     {
                         index: 12,
@@ -1587,7 +1587,7 @@ for i in range(N_nodos):
                         focusView: "iteracion",
                         digestTitle: "Video 7: Residuals with Weights",
                         digestBody: "En vez de exigir que el error sea cero solo en puntos sueltos, pedimos que el promedio pesado del error en cada tramo sea cero.",
-                        digestAnalogy: "🧽 Repartimos y anulamos el error a lo largo de todo el cable."
+                        digestAnalogy: "Repartimos y anulamos el error a lo largo de todo el cable."
                     },
                     {
                         index: 13,
@@ -1598,7 +1598,7 @@ for i in range(N_nodos):
                         focusView: "vecinos",
                         digestTitle: "Video 8: Weighted Residual Method",
                         digestBody: "Presenta la familia general de métodos numéricos para anular el residuo en problemas de física e ingeniería.",
-                        digestAnalogy: "🧰 Diferencias Finitas anula el error en puntos; Elementos Finitos lo anula en promedio por tramo."
+                        digestAnalogy: "Diferencias Finitas anula el error en puntos; Elementos Finitos lo anula en promedio por tramo."
                     },
                     {
                         index: 14,
@@ -1609,7 +1609,7 @@ for i in range(N_nodos):
                         focusView: "vecinos",
                         digestTitle: "Video 9: Galerkin Method",
                         digestBody: "Galerkin descubrió que la mejor forma de pesar el error es usar las mismas funciones de forma de los nodos.",
-                        digestAnalogy: "🏆 Es la receta matemática que convierte integrales en la misma regla de vecinos que ya conoces."
+                        digestAnalogy: "Es la receta matemática que convierte integrales en la misma regla de vecinos que ya conoces."
                     }
                 ]
             },
@@ -1625,7 +1625,7 @@ for i in range(N_nodos):
                         focusView: "campo",
                         digestTitle: "Video 10: Integration by Parts",
                         digestBody: "Truco matemático para pasar de necesitar segundas derivadas (curvatura) a necesitar solo primeras derivadas (la pendiente o Campo Eléctrico $E$).",
-                        digestAnalogy: "📉 Gracias a esto podemos usar tramos rectos simples sin que las cuentas fallen."
+                        digestAnalogy: "Gracias a esto podemos usar tramos rectos simples sin que las cuentas fallen."
                     },
                     {
                         index: 16,
@@ -1636,7 +1636,7 @@ for i in range(N_nodos):
                         focusView: "sistema",
                         digestTitle: "Video 11: Strong Form, Weak Form & SLE",
                         digestBody: "Muestra cómo la ecuación diferencial se transforma finalmente en un sistema de ecuaciones algebraicas $[K]\\{V\\} = \\{F\\}$.",
-                        digestAnalogy: "🔢 Exactamente igual al sistema de ecuaciones que ves en la Pestaña 5 del simulador."
+                        digestAnalogy: "Exactamente igual al sistema de ecuaciones que ves en la Pestaña 5 del simulador."
                     }
                 ]
             },
@@ -1652,7 +1652,7 @@ for i in range(N_nodos):
                         focusView: "sistema",
                         digestTitle: "Video 12: Assembly (Ensamblaje)",
                         digestBody: "Cuando juntas el tramo izquierdo y el tramo derecho de un nodo, sus aportes se suman ($1 + 1 = 2$), formando la diagonal con el número $2$ y los vecinos con $-1$.",
-                        digestAnalogy: "🧩 ¡Aquí ves por qué Elementos Finitos y Diferencias Finitas llegan a la misma matriz $[-1, 2, -1]$!"
+                        digestAnalogy: "¡Aquí ves por qué Elementos Finitos y Diferencias Finitas llegan a la misma matriz $[-1, 2, -1]$!"
                     },
                     {
                         index: 18,
@@ -1663,7 +1663,7 @@ for i in range(N_nodos):
                         focusView: "sistema",
                         digestTitle: "Video 13: Boundary Conditions",
                         digestBody: "Para poder resolver los voltajes internos, necesitamos fijar los voltajes de la batería en los dos extremos del cable ($V_{\\text{izq}}$ y $V_{\\text{der}}$).",
-                        digestAnalogy: "🔋 Sin conectar la batería en los extremos, el sistema tendría infinitas respuestas."
+                        digestAnalogy: "Sin conectar la batería en los extremos, el sistema tendría infinitas respuestas."
                     },
                     {
                         index: 19,
@@ -1674,7 +1674,7 @@ for i in range(N_nodos):
                         focusView: "sistema",
                         digestTitle: "Video 14: Defining Matrix Components",
                         digestBody: "Cálculo detallado de cada término de la matriz y del vector de cargas eléctricas o térmicas.",
-                        digestAnalogy: "📐 Revisa la Pestaña 5 del laboratorio para ver los números calculados en tiempo real."
+                        digestAnalogy: "Revisa la Pestaña 5 del laboratorio para ver los números calculados en tiempo real."
                     }
                 ]
             },
@@ -1689,8 +1689,8 @@ for i in range(N_nodos):
                         level: "Curso FEM",
                         focusView: "cable",
                         digestTitle: "Video 15: Summary",
-                        digestBody: "Repaso completo de todos los pasos de una simulación numérica: Discretizar ➔ Plantear ecuaciones por nodo/elemento ➔ Ensamblar matriz ➔ Resolver y graficar.",
-                        digestAnalogy: "🎓 Es el mismo flujo universal que usan los programas profesionales de ingeniería."
+                        digestBody: "Repaso completo de todos los pasos de una simulación numérica: Discretizar → Plantear ecuaciones por nodo/elemento → Ensamblar matriz → Resolver y graficar.",
+                        digestAnalogy: "Es el mismo flujo universal que usan los programas profesionales de ingeniería."
                     },
                     {
                         index: 21,
@@ -1701,7 +1701,7 @@ for i in range(N_nodos):
                         focusView: "vecinos",
                         digestTitle: "Video 16: Another Example",
                         digestBody: "Aplicación paso a paso con fuentes internas activas para observar cómo cambia la curvatura de la solución.",
-                        digestAnalogy: "⚡ Activa el botón 'Con Carga Espacial' arriba a la izquierda para reproducir este efecto."
+                        digestAnalogy: "Activa el botón 'Con Carga Espacial' arriba a la izquierda para reproducir este efecto."
                     },
                     {
                         index: 22,
@@ -1712,7 +1712,7 @@ for i in range(N_nodos):
                         focusView: "iteracion",
                         digestTitle: "Video 17: Animated Overview",
                         digestBody: "Animación integradora que muestra cómo los nodos discretos reconstruyen la física continua a lo largo de la barra 1D.",
-                        digestAnalogy: "🚀 ¡Felicidades! Has recorrido desde el concepto básico de Bachillerato hasta Elementos Finitos."
+                        digestAnalogy: "¡Felicidades! Has recorrido desde el concepto básico de Bachillerato hasta Elementos Finitos."
                     }
                 ]
             }
@@ -1782,7 +1782,7 @@ for i in range(N_nodos):
                         <div class="lesson-details">
                             <div class="lesson-title">${lesson.title}</div>
                             <div class="lesson-sub">
-                                <span>⏱ ${lesson.duration}</span>
+                                <span>${lesson.duration}</span>
                                 <span class="${badgeClass}">${lesson.level}</span>
                             </div>
                         </div>
@@ -1822,7 +1822,7 @@ for i in range(N_nodos):
             document.getElementById('videoTitleText').innerText = lesson.title;
 
             // Actualizar cápsula de Bachillerato
-            document.getElementById('digestTag').innerText = `💡 Cápsula Didáctica • ${lesson.level}`;
+            document.getElementById('digestTag').innerText = `Cápsula Didáctica • ${lesson.level}`;
             document.getElementById('digestTitle').innerText = lesson.digestTitle;
             document.getElementById('digestBody').innerHTML = lesson.digestBody;
             document.getElementById('digestAnalogy').innerHTML = lesson.digestAnalogy;
@@ -1867,10 +1867,10 @@ for i in range(N_nodos):
             const btn = document.getElementById('btnToggleComplete');
             if (completedSet.has(currentLessonIndex)) {
                 btn.classList.add('completed');
-                btn.innerHTML = '✓ Completada';
+                btn.innerHTML = 'Completada';
             } else {
                 btn.classList.remove('completed');
-                btn.innerHTML = '✓ Marcar Completada';
+                btn.innerHTML = 'Marcar Completada';
             }
         }
 
@@ -2048,7 +2048,7 @@ for i in range(N_nodos):
             if (autoPlayTimer) {
                 clearInterval(autoPlayTimer);
                 autoPlayTimer = null;
-                document.getElementById('btnAutoPlay').innerText = '▶️ Auto-Animar Simulación';
+                document.getElementById('btnAutoPlay').innerText = 'Auto-Animar Simulación';
             }
             if (!currentFDMResults) return;
             const { nn, V1, Vn } = currentFDMResults;
@@ -2078,9 +2078,9 @@ for i in range(N_nodos):
             if (autoPlayTimer) {
                 clearInterval(autoPlayTimer);
                 autoPlayTimer = null;
-                btn.innerText = '▶️ Auto-Animar Simulación';
+                btn.innerText = 'Auto-Animar Simulación';
             } else {
-                btn.innerText = '⏸️ Pausar Animación';
+                btn.innerText = 'Pausar Animación';
                 autoPlayTimer = setInterval(() => {
                     stepIteration();
                     // Detener si ya convergió casi por completo
@@ -2088,7 +2088,7 @@ for i in range(N_nodos):
                     if (maxErr < 0.005 || iterCount > 150) {
                         clearInterval(autoPlayTimer);
                         autoPlayTimer = null;
-                        btn.innerText = '▶️ Auto-Animar Simulación';
+                        btn.innerText = 'Auto-Animar Simulación';
                     }
                 }, 260);
             }
@@ -2162,7 +2162,7 @@ for i in range(N_nodos):
                 document.getElementById('stLeftTitle').innerText = `Vecino Izquierdo (Nodo ${i})`;
                 document.getElementById('stLeftVal').innerText = `${vLeft.toFixed(2)} V`;
 
-                document.getElementById('stCenterTitle').innerText = `🎯 Nodo Analizado (Nodo ${i + 1})`;
+                document.getElementById('stCenterTitle').innerText = `Nodo Analizado (Nodo ${i + 1})`;
                 document.getElementById('stCenterVal').innerText = `${vCenter.toFixed(2)} V`;
 
                 document.getElementById('stRightTitle').innerText = `Vecino Derecho (Nodo ${i + 2})`;
@@ -2259,7 +2259,7 @@ for i in range(N_nodos):
                 eqHtml += `• <strong>Nodo 1 (Extremo Izq.):</strong> $V_1 = ${V1}\\text{ V}$<br>`;
                 for (let i = 1; i < nn - 1; i++) {
                     const rhs = (rhoEps * dx * dx).toFixed(2);
-                    eqHtml += `• <strong>Nodo ${i + 1} (Interior):</strong> $-V_{${i}} + 2V_{${i + 1}} - V_{${i + 2}} = ${rhs}$ <span style="color:#059669;font-weight:700;">➔ $V_{${i + 1}} = ${nodes_V[i].toFixed(2)}\\text{ V}$</span><br>`;
+                    eqHtml += `• <strong>Nodo ${i + 1} (Interior):</strong> $-V_{${i}} + 2V_{${i + 1}} - V_{${i + 2}} = ${rhs}$ <span style="color:#059669;font-weight:700;">→ $V_{${i + 1}} = ${nodes_V[i].toFixed(2)}\\text{ V}$</span><br>`;
                 }
                 eqHtml += `• <strong>Nodo ${nn} (Extremo Der.):</strong> $V_{${nn}} = ${Vn}\\text{ V}$`;
                 document.getElementById('equations-list-box').innerHTML = eqHtml;

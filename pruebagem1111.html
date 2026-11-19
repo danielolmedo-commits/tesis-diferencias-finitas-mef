@@ -99,10 +99,10 @@
     const cen = (f(x + h) - f(x - h)) / (2 * h);
     const sec = (f(x + h) - 2 * f(x) + f(x - h)) / (h * h);
     document.getElementById('derivResults').innerHTML = `
-      ➡️ <b>Forward:</b> ${fwd.toFixed(3)} (Error: ${Math.abs(4 - fwd).toFixed(3)})<br>
-      ⬅️ <b>Backward:</b> ${bwd.toFixed(3)} (Error: ${Math.abs(4 - bwd).toFixed(3)})<br>
-      🎯 <b>Central 1ra Derivada:</b> ${cen.toFixed(3)}<br>
-      📐 <b>Central 2da Derivada:</b> ${sec.toFixed(3)}`;
+      <b>Forward:</b> ${fwd.toFixed(3)} (Error: ${Math.abs(4 - fwd).toFixed(3)})<br>
+      <b>Backward:</b> ${bwd.toFixed(3)} (Error: ${Math.abs(4 - bwd).toFixed(3)})<br>
+      <b>Central 1ra Derivada:</b> ${cen.toFixed(3)}<br>
+      <b>Central 2da Derivada:</b> ${sec.toFixed(3)}`;
   }
 
   // PÁGINA 2: Molécula
