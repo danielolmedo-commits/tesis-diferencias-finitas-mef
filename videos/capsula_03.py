@@ -33,8 +33,8 @@ SEGMENTS = [
         "narration": (
             "Imagina una placa metálica cuyo borde superior arde a cien grados Celsius "
             "mientras los otros tres lados se mantienen a cero grados en hielo. "
-            "En estado estacionario y sin fuentes internas rige la ecuación de Laplace: nabla cuadrado de te igual a cero. "
-            "Al despejar te sub... í coma jota en nuestra molécula en cruz, surge una regla bellísima: "
+            "En estado estacionario y sin fuentes internas rige la ecuación de Laplace: nabla cuadrado de Te igual a cero. "
+            "Al despejar Te subíndice i coma jota en nuestra molécula en cruz, surge una regla bellísima: "
             "cada nodo es simplemente el promedio exacto de sus cuatro vecinos."
         ),
     },

@@ -51,7 +51,7 @@ def get_ffmpeg_exe() -> str:
 
 
 # ==============================================================================
-# GUIONES DE VOZ (GONZALO + SALOMÉ) CON SUBÍNDICES PAUSADOS ("sub... ")
+# GUIONES DE VOZ (GONZALO + SALOMÉ) CON SUBÍNDICES NATURALES ("subíndice ...")
 # ==============================================================================
 DEMO1_SEGMENTS = [
     {
@@ -61,8 +61,8 @@ DEMO1_SEGMENTS = [
         "subtitle": "Paso 1: Viajan los numeradores de Forward y Backward hacia el denominador común 2h.",
         "narration": (
             "Veamos en cámara lenta cómo nace la diferencia central. "
-            "Tomamos el numerador de la pendiente hacia adelante: ye sub... í más uno, menos ye sub... í, "
-            "y le sumamos el numerador de la pendiente hacia atrás: más ye sub... í, menos ye sub... í menos uno, "
+            "Tomamos el numerador de la pendiente hacia adelante: ye subíndice i más uno, menos ye subíndice i, "
+            "y le sumamos el numerador de la pendiente hacia atrás: más ye subíndice i, menos ye subíndice i menos uno, "
             "todo sobre el denominador común dos hache."
         ),
     },
@@ -72,9 +72,9 @@ DEMO1_SEGMENTS = [
         "style": "explain",
         "subtitle": "En el centro, −yᵢ y +yᵢ chocan y se cancelan (= 0), cerrando la fracción en (yᵢ₊₁ − yᵢ₋₁) / (2h).",
         "narration": (
-            "¡Mira el centro del numerador! Menos ye sub... í y más ye sub... í son exactamente opuestos: "
+            "¡Mira el centro del numerador! Menos ye subíndice i y más ye subíndice i son exactamente opuestos: "
             "chocan, se anulan en cero, y los extremos viajan hacia el centro para formar "
-            "ye sub... í más uno, menos ye sub... í menos uno, entre dos hache."
+            "ye subíndice i más uno, menos ye subíndice i menos uno, entre dos hache."
         ),
     },
     {
@@ -84,7 +84,7 @@ DEMO1_SEGMENTS = [
         "subtitle": "Paso 2 (Serie de Taylor): Al restar término a término, se anulan tanto yᵢ como el término cuadrático (h²/2)·y''ᵢ.",
         "narration": (
             "¿Y por qué su precisión es cuadrática? Si escribimos las series de Taylor hacia adelante y hacia atrás "
-            "y las restamos columna por columna, ye sub... í se cancela, las primeras derivadas se suman en dos hache por ye prima, "
+            "y las restamos columna por columna, ye subíndice i se cancela, las primeras derivadas se suman en dos hache por ye prima, "
             "y los términos con hache al cuadrado también se anulan por completo. "
             "Al despejar ye prima, el error que sobrevive es de orden hache al cuadrado."
         ),
@@ -96,7 +96,7 @@ DEMO1_SEGMENTS = [
         "subtitle": "Paso 3 (2da Derivada): Restamos las pendientes entre h; los dos −yᵢ se fusionan en −2yᵢ formando [+1, −2, +1].",
         "narration": (
             "Finalmente, para la segunda derivada restamos la pendiente delantera menos la trasera y dividimos entre hache. "
-            "Observa cómo los dos términos centrales negativos viajan juntos para fusionarse en menos dos ye sub... í. "
+            "Observa cómo los dos términos centrales negativos viajan juntos para fusionarse en menos dos ye subíndice i. "
             "De ahí viajan directamente los famosos pesos de nuestra molécula: más uno, menos dos y más uno."
         ),
     },
@@ -120,21 +120,36 @@ DEMO2_SEGMENTS = [
         "style": "math",
         "subtitle": "Paso 2: Los valores de borde conocidos (50 a la izquierda y 0 abajo) viajan desde la malla hasta la ecuación.",
         "narration": (
-            "Pero fíjate en la malla: el vecino izquierdo u sub... cero coma uno toca el borde fijo de cincuenta, "
-            "y el vecino inferior u sub... uno coma cero toca el borde de cero. "
+            "Pero fíjate en la malla: el vecino izquierdo u subíndice cero coma uno toca el borde fijo de cincuenta, "
+            "y el vecino inferior u subíndice uno coma cero toca el borde de cero. "
             "Esos dos números viajan directamente desde la frontera para sustituir a sus símbolos en la ecuación."
         ),
     },
     {
         "id": "d2_s3_viajan_matriz",
         "voice": DEFAULT_VOICE,
-        "style": "endpoint",
+        "style": "explain",
         "subtitle": "Paso 3: El 50 cruza el signo '=' hacia {b}, y los coeficientes [4, −1, −1, 0] viajan a la Fila 1 de la matriz [A].",
         "narration": (
             "Ahora el cincuenta conocido salta al otro lado del signo igual, "
             "y los coeficientes de nuestras incógnitas internas, cuatro, menos uno, menos uno y cero, "
             "viajan directo a sus casillas en la primera fila de la matriz A. "
-            "Al repetirlo en los cuatro nodos internos, el sistema queda listo y resuelto."
+            "Al repetirlo en los cuatro nodos internos, el sistema queda ensamblado y listo para resolverse."
+        ),
+    },
+    {
+        "id": "d2_s4_invertible_condicionada",
+        "voice": COHOST_VOICE,
+        "style": "endpoint",
+        "subtitle": "Paso 4: Matriz dispersa pero con dominancia diagonal (4 > 2), det(A) = 192 ≠ 0 (invertible) y κ(A) = 3.0 (bien condicionada).",
+        "narration": (
+            "Pero surge una gran pregunta: si esta matriz tiene tantos ceros, ¿por qué sí se puede resolver? "
+            "Aunque es una matriz dispersa, al enviar las fronteras de Dirichlet al vector be, "
+            "el cuatro de la diagonal principal siempre domina sobre la suma de sus vecinos fuera de ella. "
+            "Gracias a esa dominancia diagonal y a su simetría definida positiva, "
+            "su determinante es ciento noventa y dos, distinto de cero: la matriz tiene inversa única. "
+            "Además, su número de condición es apenas tres, lo que la hace una matriz bien condicionada: "
+            "pequeños errores de redondeo no se amplifican y la solución es completamente estable."
         ),
     },
 ]
@@ -148,8 +163,8 @@ DEMO3_SEGMENTS = [
         "narration": (
             "Veamos paso a paso cómo pasamos de la ecuación diferencial de Laplace a la fórmula del promedio de los cuatro vecinos. "
             "Partimos de la segunda derivada parcial de Te respecto a equis, más la segunda derivada respecto a ye, igual a cero. "
-            "Primero sustituimos la derivada en equis variando el índice í y dejando fijo jota: "
-            "Te sub... í más uno coma jota, menos dos Te sub... í coma jota, más Te sub... í menos uno coma jota, entre delta equis al cuadrado. "
+            "Primero sustituimos la derivada en equis variando el índice i y dejando fijo jota: "
+            "Te subíndice i más uno coma jota, menos dos Te subíndice i coma jota, más Te subíndice i menos uno coma jota, entre delta equis al cuadrado. "
             "Y hacemos exactamente lo mismo en el eje vertical variando el índice jota, entre delta ye al cuadrado."
         ),
     },
@@ -161,8 +176,8 @@ DEMO3_SEGMENTS = [
         "narration": (
             "Ahora, como nuestra malla es cuadrada, delta equis y delta ye son iguales al paso hache. "
             "Al multiplicar toda la ecuación por hache al cuadrado, ambos denominadores viajan hacia el cero de la derecha y desaparecen. "
-            "Y observa los dos términos centrales negativos: menos dos Te sub... í coma jota del eje equis, "
-            "y menos dos Te sub... í coma jota del eje ye, viajan al centro para fusionarse en menos cuatro Te sub... í coma jota."
+            "Y observa los dos términos centrales negativos: menos dos Te subíndice i coma jota del eje equis, "
+            "y menos dos Te subíndice i coma jota del eje ye, viajan al centro para fusionarse en menos cuatro Te subíndice i coma jota."
         ),
     },
     {
@@ -171,7 +186,7 @@ DEMO3_SEGMENTS = [
         "style": "endpoint",
         "subtitle": "Paso 3: −4Tᵢ,ⱼ cruza el signo '=' como +4Tᵢ,ⱼ y el 4 baja dividiendo → Promedio exacto de los 4 vecinos.",
         "narration": (
-            "Por último hacemos el despeje: el término menos cuatro Te sub... í coma jota salta al lado derecho del signo igual con signo positivo. "
+            "Por último hacemos el despeje: el término menos cuatro Te subíndice i coma jota salta al lado derecho del signo igual con signo positivo. "
             "Y ese cuatro que multiplica baja dividiendo a toda la suma. "
             "¡Así demostramos por qué la temperatura en cada nodo de la placa es exactamente la suma de sus cuatro vecinos dividida entre cuatro!"
         ),
@@ -224,6 +239,9 @@ FORMULAS_ALL = {
     "d2_tok_u10": '#set text(fill: rgb("#fbbf24"), size: 22pt, weight: "bold")\n$ u_(1,0) $',
     "d2_tok_m4u11": '#set text(fill: rgb("#f8fafc"), size: 22pt, weight: "bold")\n$ - 4 u_(1,1) $',
     "d2_row_ready": '#set text(fill: rgb("#f8fafc"), size: 22pt, weight: "bold")\n$ 4 u_(1,1)  -  1 u_(2,1)  -  1 u_(1,2)  +  0 u_(2,2)  =  50 $',
+    "d2_s4_diag":   '#set text(fill: rgb("#38bdf8"), size: 20pt, weight: "bold")\n$ |a_(i i)| = 4  >  |-1| + |-1| + |0| = 2 $',
+    "d2_s4_det":    '#set text(fill: rgb("#34d399"), size: 20pt, weight: "bold")\n$ det(A) = 192 != 0  ==>  exists A^(-1) $',
+    "d2_s4_cond":   '#set text(fill: rgb("#fbbf24"), size: 20pt, weight: "bold")\n$ kappa(A) = frac(lambda_max, lambda_min) = frac(6, 2) = 3.0 $',
 
     # Demo 3: Derivación completa desde EDP de Laplace hasta el promedio de 4 vecinos
     "d3_pde_x":   '#set text(fill: rgb("#38bdf8"), size: 25pt, weight: "bold")\n$ frac(partial^2 T, partial x^2) $',
@@ -684,6 +702,119 @@ class Demo02SustitucionDirichletScene(Scene):
 
         self.play(FadeIn(rest_mobs, shift=UP * 0.10), run_time=1.4)
         self.wait(max(0.1, t3 - 5.6))
+
+        # ---------------- SEGMENTO 4: MATRIZ DISPERSA, DOMINANCIA DIAGONAL, INVERSA Y CONDICIONAMIENTO ----------------
+        t4 = timings[3]["duration"]
+        hud.show(timings[3])
+
+        # Limpiar escenario anterior de forma ordenada antes de abrir el análisis de [A]
+        stage_p123 = VGroup(
+            mesh_all, eq_stage_card, eq_stage_lbl, eq_sign,
+            chip_rhs_50, c_p4, t_u11, c_m1a, t_u21, c_m1b, t_u12, c_z22, t_u22,
+            mat_card, mat_hdr, row1_hl, m_r1_c1, m_r1_c2, m_r1_c3, m_r1_c4, m_r1_b, rest_mobs,
+        )
+        self.play(FadeOut(stage_p123), run_time=0.7)
+
+        s4_title = Text(
+            "Paso 4: ¿Por qué [A] se puede resolver aunque tenga muchos ceros?",
+            font="Segoe UI", font_size=20, weight=BOLD, color="#fde68a",
+        ).move_to(np.array([0.0, 2.52, 0.0]))
+
+        # Panel izquierdo: Matriz [A] ampliada para inspeccionar ceros, diagonal y simetría
+        a_card = RoundedRectangle(
+            corner_radius=0.14, width=5.25, height=4.35,
+            fill_color="#0f172a", fill_opacity=0.92, stroke_color="#475569", stroke_width=1.8,
+        ).move_to(np.array([-3.45, -0.15, 0.0]))
+        a_hdr = Text(
+            "Matriz Global [A] (4×4 Simétrica)",
+            font="Segoe UI", font_size=15.5, weight=BOLD, color="#e2e8f0",
+        ).move_to(a_card.get_top() + DOWN * 0.34)
+        a_sub = Text(
+            "Matriz dispersa (sparse): los ceros indican\nnodos que no son vecinos directos",
+            font="Segoe UI", font_size=12.5, color="#94a3b8", line_spacing=1.15,
+        ).move_to(a_card.get_bottom() + UP * 0.45)
+
+        a_vals = [
+            ["4", "−1", "−1", "0"],
+            ["−1", "4", "0", "−1"],
+            ["−1", "0", "4", "−1"],
+            ["0", "−1", "−1", "4"],
+        ]
+        ax_cols = [-4.68, -3.86, -3.04, -2.22]
+        ay_rows = [1.02, 0.30, -0.42, -1.14]
+
+        # Corchetes vectoriales alrededor de [A]
+        brk_l = VMobject(color="#94a3b8", stroke_width=3.2).set_points_as_corners([
+            np.array([-5.08, 1.42, 0]), np.array([-5.28, 1.42, 0]),
+            np.array([-5.28, -1.54, 0]), np.array([-5.08, -1.54, 0]),
+        ])
+        brk_r = VMobject(color="#94a3b8", stroke_width=3.2).set_points_as_corners([
+            np.array([-1.82, 1.42, 0]), np.array([-1.62, 1.42, 0]),
+            np.array([-1.62, -1.54, 0]), np.array([-1.82, -1.54, 0]),
+        ])
+
+        diag_cells = VGroup()
+        off_cells = VGroup()
+        zero_cells = VGroup()
+        diag_halos = VGroup()
+        zero_halos = VGroup()
+
+        for r in range(4):
+            for c in range(4):
+                v = a_vals[r][c]
+                pt = np.array([ax_cols[c], ay_rows[r], 0.0])
+                if r == c:
+                    halo = RoundedRectangle(corner_radius=0.08, width=0.64, height=0.52, fill_color="#1d4ed8", fill_opacity=0.28, stroke_color="#38bdf8", stroke_width=1.8).move_to(pt)
+                    diag_halos.add(halo)
+                    diag_cells.add(Text(v, font="Segoe UI", font_size=22, weight=BOLD, color="#38bdf8").move_to(pt))
+                elif v == "0":
+                    halo = RoundedRectangle(corner_radius=0.08, width=0.58, height=0.48, fill_color="#334155", fill_opacity=0.35, stroke_color="#94a3b8", stroke_width=1.4).move_to(pt)
+                    zero_halos.add(halo)
+                    zero_cells.add(Text(v, font="Segoe UI", font_size=21, weight=BOLD, color="#94a3b8").move_to(pt))
+                else:
+                    off_cells.add(Text(v, font="Segoe UI", font_size=21, weight=BOLD, color="#fbbf24").move_to(pt))
+
+        self.play(
+            FadeIn(s4_title),
+            FadeIn(VGroup(a_card, a_hdr, brk_l, brk_r, diag_cells, off_cells, zero_cells)),
+            run_time=1.3,
+        )
+
+        # Destacar primero los ceros (matriz dispersa)
+        self.play(FadeIn(zero_halos), FadeIn(a_sub), run_time=1.1)
+
+        # Panel derecho: 3 tarjetas apiladas con separación generosa (cero traslapes)
+        # Tarjeta 1: Dominancia Diagonal (y = +1.35)
+        c1_bg = RoundedRectangle(corner_radius=0.12, width=6.55, height=1.24, fill_color="#082f49", fill_opacity=0.35, stroke_color="#38bdf8", stroke_width=2.0).move_to(np.array([2.90, 1.35, 0.0]))
+        c1_ttl = Text("1. Dominancia Diagonal (gracias a fronteras Dirichlet)", font="Segoe UI", font_size=14, weight=BOLD, color="#bae6fd").move_to(c1_bg.get_top() + DOWN * 0.27)
+        c1_eq = load_svg("d2_s4_diag", height=0.42, max_width=5.95).move_to(c1_bg.get_center() + DOWN * 0.16)
+
+        self.play(
+            FadeOut(zero_halos),
+            FadeIn(diag_halos),
+            FadeIn(c1_bg),
+            FadeIn(c1_ttl),
+            run_time=1.1,
+        )
+        self.play(FadeIn(c1_eq, shift=UP * 0.08), run_time=0.9)
+
+        # Tarjeta 2: Tiene Inversa Única (y = -0.15)
+        c2_bg = RoundedRectangle(corner_radius=0.12, width=6.55, height=1.24, fill_color="#064e3b", fill_opacity=0.35, stroke_color="#34d399", stroke_width=2.0).move_to(np.array([2.90, -0.15, 0.0]))
+        c2_ttl = Text("2. Tiene Inversa Única (Simétrica Definida Positiva)", font="Segoe UI", font_size=14, weight=BOLD, color="#a7f3d0").move_to(c2_bg.get_top() + DOWN * 0.27)
+        c2_eq = load_svg("d2_s4_det", height=0.42, max_width=5.95).move_to(c2_bg.get_center() + DOWN * 0.16)
+
+        self.play(FadeIn(c2_bg), FadeIn(c2_ttl), run_time=0.9)
+        self.play(FadeIn(c2_eq, shift=UP * 0.08), run_time=0.9)
+
+        # Tarjeta 3: Matriz Bien Condicionada (y = -1.65)
+        c3_bg = RoundedRectangle(corner_radius=0.12, width=6.55, height=1.24, fill_color="#451a03", fill_opacity=0.35, stroke_color="#fbbf24", stroke_width=2.0).move_to(np.array([2.90, -1.65, 0.0]))
+        c3_ttl = Text("3. Matriz Bien Condicionada (Solución estable y precisa)", font="Segoe UI", font_size=14, weight=BOLD, color="#fde68a").move_to(c3_bg.get_top() + DOWN * 0.27)
+        c3_eq = load_svg("d2_s4_cond", height=0.56, max_width=5.95).move_to(c3_bg.get_center() + DOWN * 0.16)
+
+        self.play(FadeIn(c3_bg), FadeIn(c3_ttl), run_time=0.9)
+        self.play(FadeIn(c3_eq, shift=UP * 0.08), run_time=0.9)
+
+        self.wait(max(0.1, t4 - 8.7))
 
 
 # ==============================================================================

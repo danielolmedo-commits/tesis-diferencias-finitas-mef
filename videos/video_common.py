@@ -34,16 +34,17 @@ PROSODY_PRESETS = {
 
 def validate_subscript_pronunciation(capsule_name: str, segments: list):
     """
-    Verifica que ningún guion contenga 'sub i', 'sub 0', 'sub n', etc. sin los puntos suspensivos 'sub... '
-    que obligan al motor TTS a articular una micro-pausa limpia antes del subíndice.
+    Verifica que ningún guion contenga 'sub... ' ni 'sub <letra/número>' aislados
+    (que Edge-TTS fusiona en 'subí'/'yesub' o corta con silencios artificiales).
+    Exige usar la palabra completa 'subíndice' (ej. 'ye subíndice i', 'Te subíndice i coma jota').
     """
-    bad_pattern = re.compile(r"\bsub\s+(?!\.\.\.)[a-záéíóúñ0-9]\b", re.IGNORECASE)
+    bad_pattern = re.compile(r"\bsub(?:\.\.\.|\s+[a-záéíóúñ0-9]+)\b", re.IGNORECASE)
     for seg in segments:
         m = bad_pattern.search(seg["narration"])
         if m:
             raise ValueError(
-                f"[{capsule_name} / {seg['id']}] Subíndice sin pausa detectado: '{m.group(0)}'. "
-                f"Usa 'sub... í', 'sub... cero', etc."
+                f"[{capsule_name} / {seg['id']}] Subíndice con prefijo 'sub' detectado: '{m.group(0)}'. "
+                f"Usa la palabra completa 'subíndice' (ej. 'ye subíndice i', 'u subíndice cero coma uno')."
             )
 
 

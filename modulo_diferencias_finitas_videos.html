@@ -1614,7 +1614,7 @@
             <div class="video-capsule">
                 <div class="video-capsule-player">
                     <video controls preload="metadata" playsinline>
-                        <source src="videos/01_derivadas_diferencias_finitas.mp4" type="video/mp4">
+                        <source src="videos/01_derivadas_diferencias_finitas.mp4?v=4" type="video/mp4">
                         Tu navegador no soporta video HTML5.
                     </video>
                 </div>
@@ -2015,7 +2015,7 @@
                 <div class="math-demo-grid">
                     <div class="math-demo-player">
                         <video id="demoVideo1" controls preload="metadata" playsinline>
-                            <source src="videos/demo_01_central_y_segunda_derivada.mp4?v=2" type="video/mp4">
+                            <source src="videos/demo_01_central_y_segunda_derivada.mp4?v=4" type="video/mp4">
                             Tu navegador no soporta video HTML5.
                         </video>
                     </div>
@@ -2029,19 +2029,19 @@
                                 Los numeradores de Forward y Backward viajan hacia el denominador $2h$; en el centro $-y_i$ y $+y_i$ chocan y se anulan.
                             </div>
                         </button>
-                        <button type="button" class="math-demo-step-btn" onclick="seekDemoVideo('demoVideo1', 34)">
+                        <button type="button" class="math-demo-step-btn" onclick="seekDemoVideo('demoVideo1', 36)">
                             <div class="math-demo-step-top">
                                 <span>Paso 2: Serie de Taylor columna por columna ($\mathcal{O}(h^2)$)</span>
-                                <span class="math-demo-step-time">00:34</span>
+                                <span class="math-demo-step-time">00:36</span>
                             </div>
                             <div class="math-demo-step-desc">
                                 Resta alineada sin traslapes donde se cancelan $y_i$ y el término cuadrático $\frac{h^2}{2}y''_i$, dejando $2h y'_i$.
                             </div>
                         </button>
-                        <button type="button" class="math-demo-step-btn" onclick="seekDemoVideo('demoVideo1', 55)">
+                        <button type="button" class="math-demo-step-btn" onclick="seekDemoVideo('demoVideo1', 57)">
                             <div class="math-demo-step-top">
                                 <span>Paso 3: Fusión de $-2y_i$ y viaje a la molécula $[+1, -2, +1]$</span>
-                                <span class="math-demo-step-time">00:55</span>
+                                <span class="math-demo-step-time">00:57</span>
                             </div>
                             <div class="math-demo-step-desc">
                                 Los dos términos centrales $-y_i$ se fusionan en $-2y_i$ y los coeficientes viajan a los 3 nodos de la molécula 1D.
@@ -2159,7 +2159,7 @@
             <div class="video-capsule">
                 <div class="video-capsule-player">
                     <video controls preload="metadata" playsinline>
-                        <source src="videos/02_malla_molecula_y_viga.mp4" type="video/mp4">
+                        <source src="videos/02_malla_molecula_y_viga.mp4?v=4" type="video/mp4">
                         Tu navegador no soporta video HTML5.
                     </video>
                 </div>
@@ -2227,8 +2227,8 @@
                     </div>
 
                     <div class="insight-callout">
-                        <strong>¿Qué es la "Molécula de Cálculo" (Stencil)?</strong>
-                        Es la huella geométrica de los coeficientes que conectan al nodo central con sus vecinos: el trío $[1, -2, 1]$ en 1D, o la estrella en cruz con centro $-2(1+r)$, brazos horizontales $+1$ y verticales $+r$ en 2D.
+                        <strong>¿Qué es la "Molécula de Cálculo" (<em>Computational Molecule / Stencil</em>)?</strong>
+                        Es la huella geométrica de los coeficientes que conectan al nodo central con sus vecinos: el trío $[1, -2, 1]$ en 1D, o la estrella en cruz con centro $-2(1+r)$, brazos horizontales $+1$ y verticales $+r$ en 2D. En análisis numérico se denomina clásicamente <em>molécula computacional</em> por su analogía visual con un núcleo central enlazado a sus nodos vecinos.
                     </div>
                 </div>
             </div>
@@ -2237,19 +2237,19 @@
             <div class="math-demo-spotlight amber-theme">
                 <div class="math-demo-header">
                     <div>
-                        <span class="math-demo-badge" style="background:#78350f;">Pizarrón de Demostración 2 • Con Voz y Elementos en Movimiento (0:46 min)</span>
+                        <span class="math-demo-badge" style="background:#78350f;">Pizarrón de Demostración 2 • Con Voz y Elementos en Movimiento (1:25 min)</span>
                         <h3 style="font-size:1.05rem; font-weight:800; color:var(--text); margin:6px 0 0 0;">
-                            De la Malla a la Ecuación y a la Matriz: Sustitución de Fronteras Dirichlet
+                            De la Malla a la Ecuación y a la Matriz: Fronteras Dirichlet, Inversa y Condicionamiento
                         </h3>
                     </div>
                     <span style="font-size:0.78rem; color:var(--muted); font-weight:700;">
-                        Observa cómo los números viajan desde la malla hasta la ecuación y la matriz
+                        Sustitución de fronteras y por qué [A] tiene inversa aunque sea dispersa
                     </span>
                 </div>
                 <div class="math-demo-grid">
                     <div class="math-demo-player">
                         <video id="demoVideo2" controls preload="metadata" playsinline>
-                            <source src="videos/demo_02_sustitucion_molecula_dirichlet.mp4?v=2" type="video/mp4">
+                            <source src="videos/demo_02_sustitucion_molecula_dirichlet.mp4?v=5" type="video/mp4">
                             Tu navegador no soporta video HTML5.
                         </video>
                     </div>
@@ -2279,6 +2279,15 @@
                             </div>
                             <div class="math-demo-step-desc">
                                 El $50$ cruza al lado derecho y los coeficientes $[4, -1, -1, 0]$ viajan directo a sus celdas en la Fila 1 de la matriz.
+                            </div>
+                        </button>
+                        <button type="button" class="math-demo-step-btn" onclick="seekDemoVideo('demoVideo2', 47)">
+                            <div class="math-demo-step-top">
+                                <span>Paso 4: ¿Por qué $[A]$ tiene inversa y está bien condicionada?</span>
+                                <span class="math-demo-step-time">00:47</span>
+                            </div>
+                            <div class="math-demo-step-desc">
+                                Aunque es dispersa (muchos ceros), las fronteras Dirichlet garantizan dominancia diagonal ($4 > 2$), $\det(A)=192\neq 0$ ($\exists A^{-1}$) y $\kappa(A)=3.0$.
                             </div>
                         </button>
                     </div>
@@ -2547,7 +2556,7 @@
             <div class="video-capsule">
                 <div class="video-capsule-player">
                     <video controls preload="metadata" playsinline>
-                        <source src="videos/03_difusion_calor_laplace_2d.mp4" type="video/mp4">
+                        <source src="videos/03_difusion_calor_laplace_2d.mp4?v=4" type="video/mp4">
                         Tu navegador no soporta video HTML5.
                     </video>
                 </div>
@@ -2612,7 +2621,7 @@
                 <div class="math-demo-grid">
                     <div class="math-demo-player">
                         <video id="demoVideo3" controls preload="metadata" playsinline>
-                            <source src="videos/demo_03_sustitucion_gauss_seidel_calor.mp4?v=3" type="video/mp4">
+                            <source src="videos/demo_03_sustitucion_gauss_seidel_calor.mp4?v=4" type="video/mp4">
                             Tu navegador no soporta video HTML5.
                         </video>
                     </div>
@@ -2784,7 +2793,7 @@
             <div class="video-capsule">
                 <div class="video-capsule-player">
                     <video controls preload="metadata" playsinline>
-                        <source src="videos/04_electrostatica_poisson_y_campo_e.mp4" type="video/mp4">
+                        <source src="videos/04_electrostatica_poisson_y_campo_e.mp4?v=4" type="video/mp4">
                         Tu navegador no soporta video HTML5.
                     </video>
                 </div>
@@ -3959,11 +3968,11 @@
 
             for (let i = 1; i < N; i++) {
                 const row = i - 1;
-                const M_xi = -0.5 * q * xs[i] * (L - xs[i]);
+                const M_xi = 0.5 * q * xs[i] * (L - xs[i]);
                 A_int[row][row] = -2;
                 if (i - 1 >= 1) A_int[row][row - 1] = 1;
                 if (i + 1 <= N - 1) A_int[row][row + 1] = 1;
-                b_int[row] = (h * h * M_xi) / EI; // en metros
+                b_int[row] = (h * h * M_xi) / EI; // en metros (M > 0 -> y'' > 0 -> flecha descendente y < 0)
             }
 
             const yIntMeters = solveLinearSystem(A_int, b_int);
@@ -3979,7 +3988,7 @@
 
             // Actualizar los 3 pasos algebraicos del nodo seleccionado idx
             const xi = xs[idx];
-            const Mi = -0.5 * q * xi * (L - xi);
+            const Mi = 0.5 * q * xi * (L - xi);
             const rhsMeters = (h * h * Mi) / EI;
             const rhsMM = rhsMeters * 1000;
 

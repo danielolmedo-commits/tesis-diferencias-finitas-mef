@@ -43,7 +43,7 @@ SEGMENTS = [
         "style": "explain",
         "subtitle": "En cálculo continuo h → 0 da la tangente exacta; en digital dividir 0/0 colapsa y necesitamos un paso finito h.",
         "narration": (
-            "¡Así es! En el papel, la derivada en un nodo equis sub... í es la pendiente exacta de su recta tangente "
+            "¡Así es! En el papel, la derivada en un nodo equis subíndice i es la pendiente exacta de su recta tangente "
             "cuando el paso hache tiende a cero. "
             "Pero si le pides a un procesador dividir cero entre cero, el cálculo colapsa al instante. "
             "La computadora necesita apoyarse en nodos separados por un paso finito hache."
@@ -55,8 +55,8 @@ SEGMENTS = [
         "style": "math",
         "subtitle": "Diferencia hacia adelante (Forward): cateto vertical (yᵢ₊₁ − yᵢ) entre base h.",
         "narration": (
-            "Si avanzamos un paso hache hacia la derecha hasta equis sub... í más uno, "
-            "formamos un triángulo rectángulo de base hache y altura ye sub... í más uno, menos ye sub... í. "
+            "Si avanzamos un paso hache hacia la derecha hasta equis subíndice i más uno, "
+            "formamos un triángulo rectángulo de base hache y altura ye subíndice i más uno, menos ye subíndice i. "
             "Esa pendiente secante define la diferencia finita hacia adelante."
         ),
     },
@@ -66,8 +66,8 @@ SEGMENTS = [
         "style": "explain",
         "subtitle": "Diferencia hacia atrás (Backward): (yᵢ − yᵢ₋₁) / h. Una secante subestima la pendiente y la otra la sobreestima.",
         "narration": (
-            "Y si miramos un paso hacia atrás, hasta equis sub... í menos uno, "
-            "obtenemos otra secante con altura ye sub... í, menos ye sub... í menos uno. "
+            "Y si miramos un paso hacia atrás, hasta equis subíndice i menos uno, "
+            "obtenemos otra secante con altura ye subíndice i, menos ye subíndice i menos uno. "
             "Pero observa la curva: una secante se queda corta y la otra se pasa de inclinación. "
             "¿Cómo eliminamos ese sesgo geométrico?"
         ),
@@ -79,8 +79,8 @@ SEGMENTS = [
         "subtitle": "Al promediar ambas pendientes se cancela −yᵢ + yᵢ y nace la Diferencia Central: (yᵢ₊₁ − yᵢ₋₁) / (2h).",
         "narration": (
             "¡Promediando ambas pendientes! Mira qué elegante: al sumar los numeradores, "
-            "menos ye sub... í más ye sub... í se cancelan exactamente. "
-            "Nos queda ye sub... í más uno, menos ye sub... í menos uno, dividido entre dos hache: "
+            "menos ye subíndice i más ye subíndice i se cancelan exactamente. "
+            "Nos queda ye subíndice i más uno, menos ye subíndice i menos uno, dividido entre dos hache: "
             "la diferencia central, cuya secante resulta casi paralela a la tangente exacta."
         ),
     },

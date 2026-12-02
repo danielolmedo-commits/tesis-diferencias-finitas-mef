@@ -44,8 +44,8 @@ SEGMENTS = [
         "subtitle": "Ecuación de Poisson (∇²V = −ρ/ε₀): cada nodo promedia a sus 4 vecinos más un término fuente local ρ.",
         "narration": (
             "Todo cambia cuando colocamos cargas libres dentro del dominio. "
-            "Aquí entra la ecuación de Poisson: nabla cuadrado de ve es igual a menos ro entre épsilon sub... cero. "
-            "Al despejar ve sub... í coma jota, cada nodo sigue promediando a sus cuatro vecinos, "
+            "Aquí entra la ecuación de Poisson: nabla cuadrado de ve es igual a menos ro entre épsilon subíndice cero. "
+            "Al despejar ve subíndice i coma jota, cada nodo sigue promediando a sus cuatro vecinos, "
             "pero ahora suma un empuje extra proporcional a la carga local ro."
         ),
     },

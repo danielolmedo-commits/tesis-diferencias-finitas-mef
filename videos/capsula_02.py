@@ -45,7 +45,7 @@ SEGMENTS = [
         "narration": (
             "Y aquí entra un dato histórico clave: en mil ochocientos cincuenta, el matemático alemán Lejeune Dirichlet "
             "demostró que sin fijar los bordes, una ecuación diferencial tiene infinitas soluciones flotando en el aire. "
-            "Las condiciones de frontera de Dirichlet, en los extremos ye sub... cero y ye sub... ene, "
+            "Las condiciones de frontera de Dirichlet, en los extremos ye subíndice cero y ye subíndice ene, "
             "son como los clavos que sujetan la cuerda de una guitarra: anclan de forma única todo el interior."
         ),
     },
@@ -56,8 +56,8 @@ SEGMENTS = [
         "subtitle": "Viga de Euler-Bernoulli: yᵢ₋₁ − 2yᵢ + yᵢ₊₁ = h² M(xᵢ)/(EI) forma una matriz tridiagonal exacta.",
         "narration": (
             "Veámoslo en acción sobre una viga biapoyada bajo carga distribuida. "
-            "En cada nodo interior equis sub... í, aplicamos nuestra plantilla uno, menos dos, uno "
-            "para igualar la curvatura con el momento flector dividido entre la rigidez e í. "
+            "En cada nodo interior equis subíndice i, aplicamos nuestra plantilla uno, menos dos, uno "
+            "para igualar la curvatura con el momento flector dividido entre la rigidez E por I. "
             "Eso ensambla un sistema tridiagonal que revela al instante cuánto se dobla cada punto del puente."
         ),
     },
